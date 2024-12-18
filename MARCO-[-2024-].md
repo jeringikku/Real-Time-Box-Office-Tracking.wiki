@@ -10,11 +10,11 @@ Last updated :- 18-12-2024, 01.00 PM
 
 
 
-Shows Tracked - 912
+Shows Tracked - 914
 
-Admits - 58,082
+Admits - 59,209
 
-Gross - 1,04,54,760
+Gross - 1,06,57,620
 
 
 
@@ -22,11 +22,11 @@ Gross - 1,04,54,760
 
 
 
-Shows Tracked - 118
+Shows Tracked - 121
 
-Admits - 10,989
+Admits - 11,012
 
-Gross - 20,87,910
+Gross - 20,92,280
 
 
 
@@ -35,8 +35,8 @@ Gross - 20,87,910
 
 Admits - 6833
 
-Gross - $82,004 [69,60,894]
+Gross - $86,184 [73,20,771]
 
 
 
-**TOTAL World Wide** - 1,95,03,564
+**TOTAL World Wide** - 2,00,70,671
