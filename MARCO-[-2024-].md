@@ -4,17 +4,17 @@
 ![WhatsApp Image 2024-12-18 at 12 42 01 PM](https://github.com/user-attachments/assets/fca7e599-f77e-4fbc-a887-c0856bd367c3)
 
 
-Last updated :- 19-12-2024, 07.40 AM
+Last updated :- 19-12-2024, 08.40 AM
 
 **KERALA**
 
 
 
-Shows Tracked - 1016
+Shows Tracked - 1028
 
-Admits - 81113
+Admits - 82171
 
-Gross - 1,41,94,775
+Gross - 1,43,79,925
 
 
 
@@ -22,21 +22,21 @@ Gross - 1,41,94,775
 
 
 
-Shows Tracked - 194
+Shows Tracked - 202
 
-Admits - 13,048
+Admits - 13,056
 
-Gross - 24,13,880
+Gross - 24,15,360
 
 
 
 
 **OVERSEAS** [only reported locs]
 
-Admits - 10221
+Admits - 10347
 
-Gross - $112,427 [95,49,944]
+Gross - $113,812 [96,67,590]
 
 
 
-**TOTAL World Wide** - 2,61,58,599
+**TOTAL World Wide** - 2,64,62,875
